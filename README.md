@@ -1,11 +1,15 @@
 # Vidyayug Internship
 
-This repository contains Python programs and internship tasks.
+This repository contains projects,and assignments completed during the internship.
 
-## Technologies
+## Technologies Used
 - Python
 
-## Topics
-- Python Basics
-- Programming Concepts
-- Python Applications
+## Projects
+- Student Management System
+
+## Other Tasks
+- Programming Assignments
+
+## Purpose
+To maintain project source code, programs, and updates during the internship.
