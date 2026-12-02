@@ -1,9 +1,85 @@
-# Project Management
+# Student Record Management System
 
-This folder contains the Project Management application developed during the internship.
+A simple Python application for managing student details and marks. Student records are stored in a CSV file.
 
-## Technologies
-Python
+## Technologies Used
 
-## Description
-Project files and source code.
+- **Python** - Main programming language
+- **OOP** - Classes and objects
+- **CSV** - Student data storage
+- **Exception Handling** - Handling invalid input and file errors
+
+## Project Structure
+
+```text
+student-record-management/
+|
+|-- main.py       # Menu and user input
+|-- model.py      # Student class
+|-- student.py    # Total, percentage and grade calculation
+|-- manager.py    # Add, view, update and delete operations
+|-- storage.py    # Read and write CSV records
+|-- students.csv  # Student records
+|-- README.md     # Project documentation
+|-- TEST_CHECKLIST.md
+|-- GIT_WORKFLOW.md
+|-- .gitignore
+```
+
+## How the Program Works
+
+1. The menu accepts an operation from the user.
+2. `main.py` collects and checks the required input.
+3. `StudentManager` performs the selected operation.
+4. `storage.py` reads or saves records in `students.csv`.
+5. `StudentReport` calculates total marks, percentage and grade.
+6. The menu continues until Exit is selected.
+
+## Features
+
+- Add a student
+- View one student's details
+- View all students
+- Update subject marks
+- Delete a student
+- Calculate total, percentage and grade
+- Check roll numbers and marks before saving
+
+### Subjects
+
+- Maths
+- Science
+- English
+- Computer
+- Social
+
+Roll numbers must be positive and unique. Marks must be whole numbers from 0 to 100.
+
+## Grade Calculation
+
+Grades are based on the average marks of all five subjects.
+
+| Average Marks | Grade |
+|---|---|
+| 90 and above | A+ |
+| 80-89 | A |
+| 70-79 | B |
+| 60-69 | C |
+| 40-59 | D |
+| Below 40 | Fail |
+
+## How to Run
+
+1. Install Python 3.
+2. Open CMD or a terminal in the project folder.
+3. Run:
+
+```bash
+python main.py
+```
+
+Keep `students.csv` in the project folder. No external Python packages are required.
+
+## Data Storage
+
+The application uses `students.csv` to store student records. The `storage.py` file handles reading and writing student data.
