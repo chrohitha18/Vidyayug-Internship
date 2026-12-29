@@ -1,52 +1,47 @@
 # Vidyayug Internship Projects
 
-This repository contains two separate internship projects.
+A collection of hands-on internship exercises covering Python programming, data analysis, machine learning, SQL, and exploratory data analysis (EDA). The repository is organized into separate branches to keep each area of work easy to find.
 
-## Projects
+## Branches
+
+| Branch | Purpose | Status |
+| --- | --- | --- |
+| [main](https://github.com/chrohitha18/Vidyayug-Internship/tree/main) | Repository overview and navigation | Overview only |
+| [dev1.1](https://github.com/chrohitha18/Vidyayug-Internship/tree/dev1.1) | Python, Pandas, NumPy, ML and SQL projects | Available |
+| [EDA](https://github.com/chrohitha18/Vidyayug-Internship/tree/EDA) | Exploratory Data Analysis practice | Awaiting notebook and dataset |
+
+## Projects on dev1.1
 
 ### 1. Student Record Management System
-A Python application for adding, viewing, updating, and deleting student records, with marks and grade calculations.
 
-- Folder: [Student_Management](Student_Management/)
-- Main program: [main.py](Student_Management/main.py)
-- Run: Open a terminal in `Student_Management` and execute `python main.py`.
+A Python-based student record management project that practises modular programming, data storage, and basic create, read, update and delete operations.
+
+- [Project folder](https://github.com/chrohitha18/Vidyayug-Internship/tree/dev1.1/Student_Management)
+- [Project README and instructions](https://github.com/chrohitha18/Vidyayug-Internship/blob/dev1.1/Student_Management/README.md)
 
 ### 2. Employee Data Analysis
-A data analysis practice project using Pandas, NumPy, and SQL/SQLite to inspect and clean employee records, calculate statistics, and retrieve information.
 
-- Folder: [Employee_Data_Analysis](Employee_Data_Analysis/)
-- Notebook: [Employee_Data_Analysis.ipynb](Employee_Data_Analysis/Employee_Data_Analysis.ipynb)
-- Open the notebook in Google Colab and upload the employee CSV dataset before running it.
+A Google Colab project using a sample employee dataset to practise data cleaning, Pandas and NumPy operations, basic linear regression, and SQLite queries.
 
-## Repository Structure
+- [Project folder](https://github.com/chrohitha18/Vidyayug-Internship/tree/dev1.1/Employee_Data_Analysis)
+- [Project README and instructions](https://github.com/chrohitha18/Vidyayug-Internship/blob/dev1.1/Employee_Data_Analysis/README.md)
+- [Jupyter notebook](https://github.com/chrohitha18/Vidyayug-Internship/blob/dev1.1/Employee_Data_Analysis/Employee_Data_Analysis.ipynb)
+- [Employee dataset](https://github.com/chrohitha18/Vidyayug-Internship/blob/dev1.1/Employee_Data_Analysis/employee_records_.csv)
+- [Open notebook in Google Colab](https://colab.research.google.com/github/chrohitha18/Vidyayug-Internship/blob/dev1.1/Employee_Data_Analysis/Employee_Data_Analysis.ipynb)
 
-```text
-Vidyayug-Internship/
-├── Student_Management/
-│   ├── main.py
-│   ├── manager.py
-│   ├── model.py
-│   ├── student.py
-│   ├── storage.py
-│   ├── students.csv
-│   ├── README.md
-│   ├── TEST_CHECKLIST.md
-│   ├── GIT_WORKFLOW.md
-│   └── .gitignore
-│
-├── Employee_Data_Analysis/
-│   ├── Employee_Data_Analysis.ipynb
-│   └── README.md
-│
-└── README.md
-```
+## Exploratory Data Analysis
 
-## Technologies
+The [EDA branch](https://github.com/chrohitha18/Vidyayug-Internship/tree/EDA) is reserved for future EDA exercises using descriptive statistics and data visualization. The notebook and dataset will be uploaded separately.
+
+## Tools and technologies
 
 - Python
-- Object-Oriented Programming
-- CSV
-- Pandas
-- NumPy
-- SQL with SQLite
-- Google Colab
+- Pandas and NumPy
+- scikit-learn
+- SQL and SQLite
+- Google Colab and Jupyter Notebook
+- Git and GitHub
+
+## How to navigate
+
+Select the appropriate branch from the branch dropdown above, or use the direct links in this README. Each completed project has its own folder and instructions; the main branch contains only this overview.
